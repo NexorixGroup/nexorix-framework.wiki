@@ -83,11 +83,6 @@ Sistemas modulares do mode. Cada arquivo é independente e usa `NX.Hook` para se
 ```
 systems/auth.lua       ← autenticação
 systems/admin.lua      ← administração
-systems/veiculo.lua    ← sistema de veículos
-systems/casa.lua       ← sistema de casas
-systems/fracao.lua     ← facções/gangues
-systems/economia.lua   ← economia
-systems/chat.lua       ← chat (local, global, PM)
 systems/discord.lua    ← bot Discord (incluído)
 ```
 
