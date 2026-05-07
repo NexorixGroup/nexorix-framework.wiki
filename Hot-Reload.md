@@ -10,16 +10,6 @@ Atualize scripts Lua **sem reiniciar o servidor** — jogadores continuam conect
 /reload all               → recarrega todos os scripts rastreados
 ```
 
-## Permissão
-
-Por padrão, apenas o **playerid 0** (primeiro jogador) ou jogadores com `admin >= 1` podem usar `/reload`.
-
-Para liberar para todos durante desenvolvimento:
-```lua
--- Em hotreload.luac (edite o .lua original e recompile)
--- Remova a verificação de admin
-```
-
 ## Feedback Visual
 
 Durante o `/reload all`, uma **TextDraw** no centro inferior da tela mostra cada arquivo sendo recarregado:
